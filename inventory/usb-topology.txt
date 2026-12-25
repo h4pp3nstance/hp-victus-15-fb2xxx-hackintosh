@@ -1,0 +1,39 @@
+# USB topology (sysfs) - bahan awal USB map
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/5p, 480M
+    |__ Port 001: Dev 006, If 0, Class=Mass Storage, Driver=usb-storage, 480M
+    |__ Port 003: Dev 002, If 0, Class=Video, Driver=uvcvideo, 480M
+    |__ Port 003: Dev 002, If 1, Class=Video, Driver=uvcvideo, 480M
+    |__ Port 003: Dev 002, If 2, Class=Application Specific Interface, Driver=[none], 480M
+    |__ Port 004: Dev 003, If 0, Class=Wireless, Driver=btusb, 12M
+    |__ Port 004: Dev 003, If 1, Class=Wireless, Driver=btusb, 12M
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/2p, 10000M
+/:  Bus 003.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+/:  Bus 004.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 10000M
+/:  Bus 005.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+/:  Bus 006.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 10000M
+    |__ Port 001: Dev 004, If 0, Class=Mass Storage, Driver=uas, 5000M
+/:  Bus 007.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+    |__ Port 001: Dev 002, If 0, Class=Human Interface Device, Driver=usbhid, 12M
+/:  Bus 008.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 10000M
+
+1-0:1.0 vendor=: speed= busnum= devnum= product=
+1-1 vendor=0781:5567 speed=480 busnum=1 devnum=6 product=Cruzer Blade
+1-1:1.0 vendor=: speed= busnum= devnum= product=
+1-3 vendor=30c9:0069 speed=480 busnum=1 devnum=2 product=HP Wide Vision HD Camera
+1-3:1.0 vendor=: speed= busnum= devnum= product=
+1-3:1.1 vendor=: speed= busnum= devnum= product=
+1-3:1.2 vendor=: speed= busnum= devnum= product=
+1-4 vendor=0bda:b85c speed=12 busnum=1 devnum=3 product=Bluetooth Radio
+1-4:1.0 vendor=: speed= busnum= devnum= product=
+1-4:1.1 vendor=: speed= busnum= devnum= product=
+2-0:1.0 vendor=: speed= busnum= devnum= product=
+3-0:1.0 vendor=: speed= busnum= devnum= product=
+4-0:1.0 vendor=: speed= busnum= devnum= product=
+5-0:1.0 vendor=: speed= busnum= devnum= product=
+6-0:1.0 vendor=: speed= busnum= devnum= product=
+6-1 vendor=0bda:9201 speed=5000 busnum=6 devnum=4 product=RTL9201
+6-1:1.0 vendor=: speed= busnum= devnum= product=
+7-0:1.0 vendor=: speed= busnum= devnum= product=
+7-1 vendor=1ea7:0064 speed=12 busnum=7 devnum=2 product=2.4G Mouse
+7-1:1.0 vendor=: speed= busnum= devnum= product=
+8-0:1.0 vendor=: speed= busnum= devnum= product=

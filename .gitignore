@@ -1,0 +1,14 @@
+# binaries / large downloads (obtain from upstream links in README)
+installer/
+packages/
+repos/
+*.dmg
+*.zip
+# secrets & machine-specific dumps (kept locally by owner)
+inventory/smbios-generated.txt
+inventory/bios-photos/
+inventory/*.aml
+inventory/*.dsl
+inventory/pre-shrink-hashes.txt
+efi/*/Kexts/
+*.kext/
