@@ -15,7 +15,7 @@ Serials are never printed.
 """
 import plistlib, re, shutil, uuid, pathlib, sys
 
-ROOT = pathlib.Path('/mnt/dataaaaaa/hackintosh')
+ROOT = pathlib.Path('/home/ibaysander/hackintosh')
 SRC = ROOT / 'repos/iicto-Lecoo-N155A-2025/EFI'
 DST = ROOT / 'efi-phase0/EFI'
 MAC = 'ENTER_ETHERNET_MAC_12HEX'  # eno1 RTL8168, verified via /sys/class/net/eno1/address
@@ -60,8 +60,12 @@ def adapt(d, label):
     for vals in d['NVRAM']['Add'].values():
         if 'revcpuname' in vals:
             vals['revcpuname'] = CPU_NAME
+    # Recovery/installer language: English (base Lecoo ships zh-Hans:252)
+    for vals in d['NVRAM']['Add'].values():
+        if 'prev-lang:kbd' in vals:
+            vals['prev-lang:kbd'] = 'en-US:252'
     d['Misc']['Security']['SecureBootModel'] = 'Disabled'
-    print(f'{label}: cores patched={n}, SMBIOS+ROM set, DisableIoMapper=True, APFS min set, revcpuname set')
+    print(f'{label}: cores patched={n}, SMBIOS+ROM set, DisableIoMapper=True, APFS min set, revcpuname+prev-lang=en-US set')
     return d
 
 def load(p):

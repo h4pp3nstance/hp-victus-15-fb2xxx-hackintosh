@@ -1,5 +1,11 @@
 # 00 — Master plan: Hackintosh HP Victus 15-fb2xxx (macOS Tahoe 26)
 
+> **STATUS (26 Des 2026, resume):** Proyek dilanjutkan setelah sempat
+> diarsipkan ke GitHub. Jalur target berubah ke INTERNAL (planning/10):
+> Windows dihapus, Fedora diperluas 475GB. Shrink NTFS eksternal yang
+> terhenti di 12,6% tidak dilanjutkan; volume eksternal perlu
+> `chkdsk /f` ulang sebelum dipakai sebagai tujuan backup.
+
 Konsolidasi dari `01-efi-installer.md`, `02-gpu-display.md`, `03-kexts-bios-power.md`,
 `04-milestones-risks.md` (ditulis subagent planning, diverifikasi main agent).
 Semua pengerjaan di `/mnt/dataaaaaa/hackintosh/`.
